@@ -1,2 +1,0 @@
-- [1주차](https://github.com/HeoJoe/clone1_kurly_jm/wiki/1%EC%A3%BC%EC%B0%A8)
-- [2주차](https://github.com/HeoJoe/clone1_kurly_jm/wiki/2%EC%A3%BC%EC%B0%A8)
